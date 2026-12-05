@@ -1,52 +1,105 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-
-    <title>BNCSSC- Notice Board</title>
-
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BNCSSC - Home</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
 
-    <div class="container">
+  <!-- HEADER -->
+  <header class="header">
+    <div class="brand">
+      <img id="logo1" src="./logo.png" alt="BNCSSC Logo">
 
-        <div class="header">
-            <img id= "logo1" src="./logo.png" alt="logoBNCSSC">
-            <h2>BNCSSC</h2>
-            <p id="sentence1">
-                Binalonan North Central School Sped Center
-            </p>
+      <div class="brand-text">
+        <h2>BNCSSC</h2>
+        <p id="sentence1">Binalonan North Central School SPED Center</p>
+      </div>
+    </div>
+
+    <nav class="menu" aria-label="Primary Navigation">
+      <a href="./week3.html" class="active-tab">Home</a>
+      <a href="./notices.html">All Notices</a>
+      <a href="./events.html">Events</a>
+      <a href="./advisories.html">Advisories</a>
+      <a href="./post.html" class="nav-cta">Post Notice</a>
+      <a href="./aboutUs.html">About Us</a>
+    </nav>
+  </header>
+
+
+  <!-- MAIN CONTENT -->
+  <div class="board-layout">
+    <main>
+
+      <!-- WELCOME SECTION -->
+      <section class="welcome-section">
+        <div class="welcome-content">
+          <span class="welcome-label">SCHOOL INFORMATION PORTAL</span>
+
+          <h1>Welcome to BNCSSC!</h1>
+
+          <p>
+            Stay informed and updated with the latest school
+            announcements, upcoming events, and important
+            advisories from Binalonan North Central School
+            SPED Center.
+          </p>
+
+          <div class="welcome-buttons">
+            <a href="./notices.html" class="welcome-btn">
+              View Announcements
+            </a>
+
+            <a href="./aboutUs.html" class="welcome-link">
+              Learn More →
+            </a>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- SCHOOL PHOTO CAROUSEL -->
+      <section id="home-section">
+
+        <div class="section-heading">
+          <div>
+            <h2>School Highlights</h2>
+            <p>Discover activities and moments from our school.</p>
+          </div>
         </div>
 
-        <div class="menu">
-            <a href="./week3.html">Home</a><br>
-            <a href="./notices.html">All Notices</a><br>
-            <a href="./events.html">Events</a><br>
-            <a href="./advisories.html">Advisories</a><br>
-            <a href="./post.html">Post Notice</a><br>
-            <a href="./aboutUs.html">About Us</a>
-        </div>
-        
         <div class="faculty-container">
-    <div class="carousel">
-        <div class="carousel-track">
-            <img src="./bncssc.jpg" alt="BNCSSC Campus">
-            <img src="./bncssc2.jpg" alt="BNCSSC Activity">
-            <img src="./bncssc3.jpg" alt="BNCSSC Hallway">
-            <img src="./bncssc.jpg" alt="BNCSSC Campus">
-            <img src="./bncssc2.jpg" alt="BNCSSC Activity">
-            <img src="./bncssc3.jpg" alt="BNCSSC Hallway">
-        </div>
-    </div>
-</div>
+          <div class="carousel">
+            <div class="carousel-track">
+              <img src="./bncssc.jpg" alt="BNCSSC Campus">
+              <img src="./bncssc2.jpg" alt="BNCSSC School Activity">
+              <img src="./bncssc3.jpg" alt="BNCSSC School Facilities">
 
-        <div class="footer">
-            <h4 id="alert">@ BNCSSC 2026 | Binalonan North Central School Sped Center</h4>
+              <!-- Duplicate images for continuous scrolling -->
+              <img src="./bncssc.jpg" alt="BNCSSC Campus">
+              <img src="./bncssc2.jpg" alt="BNCSSC School Activity">
+              <img src="./bncssc3.jpg" alt="BNCSSC School Facilities">
+            </div>
+          </div>
         </div>
-    </div>
+
+      </section>
+
+    </main>
+  </div>
+
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© BNCSSC 2026 | Binalonan North Central School SPED Center</p>
+    <p>School Information Portal</p>
+  </footer>
+
 </body>
 </html>

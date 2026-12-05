@@ -9,26 +9,69 @@
 </head>
 
 <body>
-  <div class="header">
-    <img id="logo1" src="./logo.png" alt="BNCSSC Logo">
-    <h2>BNCSSC</h2>
-    <p id="sentence1">Binalonan North Central School Sped Center</p>
-  </div>
+  <header class="header">
+    <div class="brand">
+      <img id="logo1" src="./logo.png" alt="BNCSSC Logo">
+      <div class="brand-text">
+        <h2>BNCSSC</h2>
+        <p id="sentence1">Binalonan North Central School Sped Center</p>
+      </div>
+    </div>
 
-  <div class="menu">
-    <a href="./week3.html">Home</a>
-    <a href="./notices.html">All Notices</a>
-    <a href="./events.html">Events</a>
-    <a href="./advisories.html">Advisories</a>
-    <a href="./post.html">Post Notice</a>
-    <a href="./aboutUs.html">About Us</a>
-  </div>
+    <nav class="menu" aria-label="Primary Navigation">
+      <a href="./week3.html">Home</a>
+      <a href="./notices.html">All Notices</a>
+      <a href="./events.html" class="active-tab">Events</a>
+      <a href="./advisories.html">Advisories</a>
+      <a href="./post.html" class="nav-cta">Post Notice</a>
+      <a href="./aboutUs.html">About Us</a>
+    </nav>
+  </header>
 
-  <main>
-    <section id="events">
-      <h2>EVENTS</h2>
-    </section>
-  </main>
+  <div class="board-layout">
+    <main>
+      <section id="events-list">
+        <h2>EVENTS</h2>
+
+        <article class="notice">
+          <h3>College of Computer Science to host the E-Games</h3>
+          <p class="meta">
+            <time datetime="2026-01-01">1 January 2026</time> · <span class="tag">Event</span>
+          </p>
+          <p>Date of Registration: January 1, 2026</p>
+        </article>
+      </section>
+    </main>
+
+    <aside>
+      <section id="deadlines">
+        <h2>UPCOMING DEADLINES</h2>
+        <table>
+          <caption>Key Dates &amp; Deadlines</caption>
+          <thead>
+            <tr>
+              <th scope="col">Activity</th>
+              <th scope="col">Date</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Enrolment ends</td>
+              <td>20 January</td>
+            </tr>
+            <tr>
+              <td>Programming contest registration</td>
+              <td>25 January</td>
+            </tr>
+            <tr>
+              <td>Checking of Git Projects</td>
+              <td>17 November</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </aside>
+  </div>
 
   <footer>
     <p>@ BNCSSC 2026 | Binalonan North Central School Sped Center</p>

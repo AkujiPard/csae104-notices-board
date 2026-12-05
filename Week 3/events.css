@@ -1,3 +1,4 @@
+
 * {
   box-sizing: border-box;
 }
@@ -7,73 +8,105 @@ body {
   font-family: "Segoe UI", Arial, sans-serif;
   background: #f3f5f4;
   color: #1f2933;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
 }
 
-/* para sa header at nav ito  */
+/* HEADER */
 .header {
-  display: grid;
-  grid-template-columns: auto 1fr;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
   align-items: center;
-  column-gap: 16px;
-  padding: 16px 32px;
-  background: #ffffff;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 15px 5%;
+  background: #1e3a8a;
+  color: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+/* LOGO AND SCHOOL NAME */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
 }
 
 #logo1 {
-  grid-row: 1 / 3;
-  width: 68px;
-  height: 68px;
+  width: 55px;
+  height: 55px;
   object-fit: contain;
+  background: white;
+  border-radius: 50%;
+  padding: 4px;
 }
 
-.header h2 {
+.brand-text h2 {
   margin: 0;
-  align-self: end;
-  font-size: 24px;
-  color: #0284c7;
+  font-size: 23px;
+  color: white;
 }
 
 #sentence1 {
-  margin: 2px 0 0;
-  align-self: start;
-  font-size: 13px;
-  color: #52606d;
+  margin: 4px 0 0;
+  font-size: 12px;
+  color: #dbeafe;
 }
 
+/* NAVIGATION */
 .menu {
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
-  gap: 28px;
-  padding: 14px 32px 14px 96px;
-  background: #1e3a8a;
+  flex-wrap: wrap;
+  gap: 6px;
 }
 
 .menu a {
-  color: #ffffff;
+  color: white;
   text-decoration: none;
   font-size: 14px;
   font-weight: 600;
+  padding: 10px 15px;
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
 }
 
-.menu a:hover {
-  text-decoration: underline;
+.menu a:hover,
+.menu a.active-tab {
+  background: #3156a5;
 }
 
-/* content ng events */
-main {
-  max-width: 960px;
-  min-height: 70vh;
+.menu a.nav-cta {
+  background: white;
+  color: #1e3a8a;
+}
+
+.menu a.nav-cta:hover,
+.menu a.nav-cta.active-tab {
+  background: #dbeafe;
+  color: #1e3a8a;
+}
+
+/* BOARD LAYOUT - ORIGINAL */
+.board-layout {
+  max-width: 1280px;
+  width: 100%;
   margin: 0 auto;
   padding: 24px 32px;
+  flex: 1;
 }
 
-#events h2 {
+/* EVENTS SECTION - ORIGINAL */
+#events-list h2 {
   margin-top: 0;
   color: #1e3a8a;
 }
 
-.event {
+.notice {
   background: #ffffff;
   border: 1px solid #d9e2ec;
   border-radius: 8px;
@@ -81,7 +114,7 @@ main {
   margin-bottom: 16px;
 }
 
-.event h3 {
+.notice h3 {
   margin: 0 0 6px;
 }
 
@@ -100,39 +133,103 @@ main {
   font-weight: bold;
 }
 
-/* footer */
+/* DEADLINES TABLE - ORIGINAL */
+#deadlines h2 {
+  margin-top: 0;
+  color: #1e3a8a;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+}
+
+th,
+td {
+  border: 1px solid #d9e2ec;
+  padding: 8px 10px;
+  text-align: left;
+}
+
+th {
+  background: #e0f2fe;
+  color: #1e3a8a;
+}
+
+/* FOOTER */
 footer {
-  background: #1e3a8a;
-  color: #ffffff;
+  margin-top: auto;
+  background: #172554;
+  color: #dbeafe;
   text-align: center;
-  padding: 16px 24px;
+  padding: 18px;
   font-size: 13px;
 }
 
 footer p {
-  margin: 0;
+  margin: 4px 0;
 }
 
-/* RESPONSIVE */
-@media (max-width: 600px) {
+/* TABLET RESPONSIVE */
+@media (max-width: 900px) {
   .header {
-    grid-template-columns: 1fr;
-    justify-items: center;
+    flex-direction: column;
+    align-items: center;
     text-align: center;
-    padding: 16px;
-  }
-
-  #logo1 {
-    grid-row: auto;
+    padding: 18px;
+    gap: 15px;
   }
 
   .menu {
     justify-content: center;
-    padding: 12px 16px;
-    gap: 14px 20px;
+  }
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+  .header {
+    padding: 15px 10px;
   }
 
-  main {
+  .brand {
+    gap: 10px;
+  }
+
+  #logo1 {
+    width: 48px;
+    height: 48px;
+  }
+
+  .brand-text h2 {
+    font-size: 20px;
+  }
+
+  #sentence1 {
+    font-size: 10px;
+  }
+
+  .menu {
+    justify-content: center;
+    gap: 4px;
+  }
+
+  .menu a {
+    font-size: 12px;
+    padding: 8px 10px;
+  }
+
+  .board-layout {
     padding: 16px;
+  }
+}
+
+/* ORIGINAL DESKTOP TWO-COLUMN LAYOUT */
+@media (min-width: 900px) {
+  .board-layout {
+    display: grid;
+    grid-template-columns: 1fr 280px;
+    gap: 24px;
+    align-items: start;
   }
 }

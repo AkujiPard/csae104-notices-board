@@ -1,0 +1,249 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BNCSSC - Home</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- SPLASH SCREEN -->
+  <section id="splash" class="screen">
+    <img class="splash-logo" src="./logo.png" alt="BNCSSC Logo">
+    <h1 class="logo">BNCSSC Notice Board</h1>
+    <div class="loader" aria-label="Loading"></div>
+  </section>
+
+
+  <!-- REGISTRATION SCREEN -->
+  <section id="register" class="screen hidden">
+
+    <form id="regForm" class="card">
+
+      <h2>Create account</h2>
+
+      <input
+        name="name"
+        placeholder="Name"
+        autocomplete="name"
+        required
+      >
+
+      <input
+        name="email"
+        type="email"
+        placeholder="Email"
+        autocomplete="email"
+        required
+      >
+
+      <input
+        name="password"
+        type="password"
+        placeholder="Password"
+        autocomplete="new-password"
+        required
+      >
+
+      <input
+        name="confirm"
+        type="password"
+        placeholder="Confirm password"
+        autocomplete="new-password"
+        required
+      >
+
+      <button type="submit">Register</button>
+
+      <p id="regMsg" class="message" role="alert"></p>
+
+      <a href="#" id="toLogin">I have an account</a>
+
+      <a href="#" id="returnHomeRegister">Return to Home</a>
+
+    </form>
+
+  </section>
+
+
+  <!-- LOGIN SCREEN -->
+  <section id="login" class="screen hidden">
+
+    <form id="logForm" class="card">
+
+      <h2>Log in</h2>
+
+      <input
+        name="email"
+        type="email"
+        placeholder="Email"
+        autocomplete="email"
+        required
+      >
+
+      <input
+        name="password"
+        type="password"
+        placeholder="Password"
+        autocomplete="current-password"
+        required
+      >
+
+      <button type="submit">Log in</button>
+
+      <p id="logMsg" class="message" role="alert"></p>
+
+      <a href="#" id="toRegister">Create an account</a>
+
+      <a href="#" id="returnHome" class="hidden">Return to Home</a>
+
+    </form>
+
+  </section>
+
+
+  <!-- MAIN HOME PAGE -->
+  <section id="welcome" class="screen hidden">
+
+    <!-- HEADER -->
+    <header class="header">
+
+      <div class="brand">
+
+        <img id="logo1" src="./logo.png" alt="BNCSSC Logo">
+
+        <div class="brand-text">
+          <h2>BNCSSC</h2>
+          <p id="sentence1">
+            Binalonan North Central School SPED Center
+          </p>
+        </div>
+
+      </div>
+
+      <!-- NAVIGATION -->
+      <nav class="menu" aria-label="Primary Navigation">
+
+        <a href="./week3.html" class="active-tab">Home</a>
+        <a href="./notices.html">All Notices</a>
+        <a href="./events.html">Events</a>
+        <a href="./advisories.html">Advisories</a>
+        <a href="./post.html" class="nav-cta">Post Notice</a>
+        <a href="./aboutUs.html">About Us</a>
+
+        <button id="menulogin" type="button">Log in</button>
+        <button id="menuregister" type="button">Register</button>
+
+        <!-- THEME TOGGLE -->
+        <button id="themeToggle" type="button">Dark Mode</button>
+
+      </nav>
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <div class="board-layout">
+
+      <main>
+
+        <!-- WELCOME SECTION -->
+        <section class="welcome-section">
+
+          <div class="welcome-content">
+
+            <span class="welcome-label">
+              SCHOOL INFORMATION PORTAL
+            </span>
+
+            <h1>Welcome to BNCSSC!</h1>
+
+            <p>
+              Stay informed and updated with the latest school
+              announcements, upcoming events, and important
+              advisories from Binalonan North Central School
+              SPED Center.
+            </p>
+
+            <div class="welcome-buttons">
+
+              <a href="./notices.html" class="welcome-btn">
+                View Announcements
+              </a>
+
+              <a href="./aboutUs.html" class="welcome-link">
+                Learn More →
+              </a>
+
+            </div>
+
+          </div>
+
+        </section>
+
+
+        <!-- SCHOOL PHOTO CAROUSEL -->
+        <section id="home-section">
+
+          <div class="section-heading">
+
+            <div>
+              <h2>School Highlights</h2>
+              <p>
+                Discover activities and moments from our school.
+              </p>
+            </div>
+
+          </div>
+
+          <div class="faculty-container">
+
+            <div class="carousel">
+
+              <div class="carousel-track">
+
+                <img src="./bncssc.jpg" alt="BNCSSC Campus">
+                <img src="./bncssc2.jpg" alt="BNCSSC School Activity">
+                <img src="./bncssc3.jpg" alt="BNCSSC School Facilities">
+
+                <!-- DUPLICATE IMAGES FOR CONTINUOUS SCROLLING -->
+                <img src="./bncssc.jpg" alt="BNCSSC Campus">
+                <img src="./bncssc2.jpg" alt="BNCSSC School Activity">
+                <img src="./bncssc3.jpg" alt="BNCSSC School Facilities">
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </section>
+
+      </main>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+      <p>
+        © BNCSSC 2026 | Binalonan North Central School SPED Center
+      </p>
+
+      <p>School Information Portal</p>
+
+    </footer>
+
+  </section>
+
+
+  <!-- EXTERNAL JAVASCRIPT -->
+  <script src="script.js"></script>
+
+</body>
+</html>

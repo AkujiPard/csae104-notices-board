@@ -1,3 +1,4 @@
+
 * {
   box-sizing: border-box;
 }
@@ -7,64 +8,102 @@ body {
   font-family: "Segoe UI", Arial, sans-serif;
   background: #f3f5f4;
   color: #1f2933;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
 }
 
-/* para sa header at nav */
+/* HEADER */
 .header {
-  display: grid;
-  grid-template-columns: auto 1fr;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
   align-items: center;
-  column-gap: 16px;
-  padding: 16px 32px;
-  background: #ffffff;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 15px 5%;
+  background: #1e3a8a;
+  color: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+/* LOGO AND SCHOOL NAME */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
 }
 
 #logo1 {
-  grid-row: 1 / 3;
-  width: 68px;
-  height: 68px;
+  width: 55px;
+  height: 55px;
   object-fit: contain;
+  background: white;
+  border-radius: 50%;
+  padding: 4px;
 }
 
-.header h2 {
+.brand-text h2 {
   margin: 0;
-  align-self: end;
-  font-size: 24px;
-  color: #0284c7;
+  font-size: 23px;
+  color: white;
 }
 
 #sentence1 {
-  margin: 2px 0 0;
-  align-self: start;
-  font-size: 13px;
-  color: #52606d;
+  margin: 4px 0 0;
+  font-size: 12px;
+  color: #dbeafe;
 }
 
+/* NAVIGATION */
 .menu {
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
-  gap: 28px;
-  padding: 14px 32px 14px 96px;
-  background: #1e3a8a;
+  flex-wrap: wrap;
+  gap: 6px;
 }
 
 .menu a {
-  color: #ffffff;
+  color: white;
   text-decoration: none;
   font-size: 14px;
   font-weight: 600;
+  padding: 10px 15px;
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
 }
 
-.menu a:hover {
-  text-decoration: underline;
+.menu a:hover,
+.menu a.active-tab {
+  background: #3156a5;
 }
 
-/* para sa board layout */
+.menu a.nav-cta {
+  background: white;
+  color: #1e3a8a;
+}
+
+.menu a.nav-cta:hover,
+.menu a.nav-cta.active-tab {
+  background: #dbeafe;
+  color: #1e3a8a;
+}
+
+/* BOARD LAYOUT */
 .board-layout {
   max-width: 1280px;
+  width: 100%;
   margin: 0 auto;
   padding: 24px 32px;
+  flex: 1;
+}
+
+/* NOTICES SECTION */
+#notices h2 {
+  margin-top: 0;
+  color: #1e3a8a;
 }
 
 .notice {
@@ -77,6 +116,11 @@ body {
 
 .notice h3 {
   margin: 0 0 6px;
+  color: #1e3a8a;
+}
+
+.notice p {
+  line-height: 1.6;
 }
 
 .meta {
@@ -86,6 +130,7 @@ body {
 }
 
 .tag {
+  display: inline-block;
   background: #e0f2fe;
   color: #1e3a8a;
   border-radius: 4px;
@@ -94,7 +139,7 @@ body {
   font-weight: bold;
 }
 
-/* para sa deadlines */
+/* UPCOMING DEADLINES */
 #deadlines h2 {
   margin-top: 0;
   color: #1e3a8a;
@@ -118,38 +163,84 @@ th {
   color: #1e3a8a;
 }
 
+/* FOOTER */
 footer {
-  background: #1e3a8a;
-  color: #ffffff;
+  margin-top: auto;
+  background: #172554;
+  color: #dbeafe;
   text-align: center;
-  padding: 16px 24px;
+  padding: 18px;
   font-size: 13px;
 }
 
-/* RESPONSIVE */
-@media (max-width: 600px) {
-  .header {
-    grid-template-columns: 1fr;
-    justify-items: center;
-    text-align: center;
-    padding: 16px;
-  }
+footer p {
+  margin: 4px 0;
+}
 
-  #logo1 {
-    grid-row: auto;
+/* TABLET RESPONSIVE */
+@media (max-width: 900px) {
+  .header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 18px;
+    gap: 15px;
   }
 
   .menu {
     justify-content: center;
-    padding: 12px 16px;
-    gap: 14px 20px;
+  }
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+  .header {
+    padding: 15px 10px;
+  }
+
+  .brand {
+    gap: 10px;
+  }
+
+  #logo1 {
+    width: 48px;
+    height: 48px;
+  }
+
+  .brand-text h2 {
+    font-size: 20px;
+  }
+
+  #sentence1 {
+    font-size: 10px;
+  }
+
+  .menu {
+    justify-content: center;
+    gap: 4px;
+  }
+
+  .menu a {
+    font-size: 12px;
+    padding: 8px 10px;
   }
 
   .board-layout {
     padding: 16px;
   }
+
+  .notice {
+    padding: 14px;
+  }
+
+  th,
+  td {
+    padding: 8px;
+    font-size: 12px;
+  }
 }
 
+/* DESKTOP TWO-COLUMN LAYOUT */
 @media (min-width: 900px) {
   .board-layout {
     display: grid;
